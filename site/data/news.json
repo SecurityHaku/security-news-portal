@@ -1,5 +1,21 @@
 [
   {
+    "id": "ffb1310ae17ec04d",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "source": "BleepingComputer",
+    "source_weight": 1.1,
+    "published": "2026-12-01T15:01:11+00:00",
+    "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+    "category": "ai",
+    "cves": [],
+    "seed": false,
+    "score": 1.099,
+    "cluster_size": 1,
+    "rank": 5,
+    "featured": true
+  },
+  {
     "id": "61209818faef07ea",
     "title": "Japan's largest power company JERA hacked, operations unaffected",
     "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
@@ -10,9 +26,9 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0981,
+    "score": 1.0974,
     "cluster_size": 1,
-    "rank": 5,
+    "rank": 6,
     "featured": true
   },
   {
@@ -26,9 +42,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0957,
+    "score": 1.0949,
     "cluster_size": 1,
-    "rank": 6,
+    "rank": 7,
     "featured": false
   },
   {
@@ -42,7 +58,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.2598,
+    "score": 1.259,
     "cluster_size": 1,
     "rank": 3,
     "featured": false
@@ -58,10 +74,10 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 1.0943,
+    "score": 1.0936,
     "cluster_size": 1,
-    "rank": 7,
-    "featured": true
+    "rank": 8,
+    "featured": false
   },
   {
     "id": "bb161343e76599c7",
@@ -74,9 +90,9 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 1.0928,
+    "score": 1.0921,
     "cluster_size": 1,
-    "rank": 8,
+    "rank": 9,
     "featured": true
   },
   {
@@ -90,9 +106,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0919,
+    "score": 1.0912,
     "cluster_size": 1,
-    "rank": 9,
+    "rank": 10,
     "featured": false
   },
   {
@@ -106,9 +122,9 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.0919,
+    "score": 1.0911,
     "cluster_size": 1,
-    "rank": 10,
+    "rank": 11,
     "featured": false
   },
   {
@@ -122,9 +138,9 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 1.0902,
+    "score": 1.0895,
     "cluster_size": 1,
-    "rank": 11,
+    "rank": 12,
     "featured": false
   },
   {
@@ -138,9 +154,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0893,
+    "score": 1.0886,
     "cluster_size": 1,
-    "rank": 12,
+    "rank": 13,
     "featured": false
   },
   {
@@ -154,9 +170,9 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 1.0888,
+    "score": 1.0881,
     "cluster_size": 1,
-    "rank": 13,
+    "rank": 14,
     "featured": true
   },
   {
@@ -170,9 +186,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0876,
+    "score": 1.0868,
     "cluster_size": 1,
-    "rank": 14,
+    "rank": 15,
     "featured": false
   },
   {
@@ -186,9 +202,9 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.0862,
+    "score": 1.0854,
     "cluster_size": 1,
-    "rank": 15,
+    "rank": 16,
     "featured": false,
     "title_ja": "アゼルバイジャンの市民社会関係者が、スパイ目的で作られた新しいWindowsマルウェアの標的に",
     "enriched_by": "free"
@@ -204,7 +220,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.2485,
+    "score": 1.2477,
     "cluster_size": 1,
     "rank": 4,
     "featured": true,
@@ -222,9 +238,9 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0831,
+    "score": 1.0824,
     "cluster_size": 1,
-    "rank": 16,
+    "rank": 17,
     "featured": false,
     "title_ja": "USB2Shell Linuxカーネルの欠陥により、悪意のあるUSBデバイスがログインせずにルートアクセスを取得可能に",
     "enriched_by": "free"
@@ -240,9 +256,9 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 1.0817,
+    "score": 1.081,
     "cluster_size": 1,
-    "rank": 17,
+    "rank": 18,
     "featured": false,
     "title_ja": "Xeroxが英国のプリンターQRラベルを交換。古いドメインがポルノサイトにリダイレクト",
     "enriched_by": "free"
@@ -258,9 +274,9 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0805,
+    "score": 1.0797,
     "cluster_size": 1,
-    "rank": 18,
+    "rank": 19,
     "featured": false,
     "title_ja": "ハッカーがカナダの軍事輸出許可システムを侵害、AI支援による攻撃の疑い",
     "enriched_by": "free"
@@ -278,7 +294,7 @@
       "CVE-2026-125812"
     ],
     "seed": false,
-    "score": 1.4043,
+    "score": 1.4034,
     "cluster_size": 1,
     "rank": 1,
     "featured": true,
@@ -296,9 +312,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0783,
+    "score": 1.0775,
     "cluster_size": 1,
-    "rank": 19,
+    "rank": 20,
     "featured": false,
     "title_ja": "Googleが、検索履歴を失うことなくユーザーが自分のデータを使用したAIトレーニングを停止できるようにする",
     "enriched_by": "free"
@@ -316,9 +332,9 @@
       "CVE-2026-61500"
     ],
     "seed": false,
-    "score": 1.0776,
+    "score": 1.0769,
     "cluster_size": 1,
-    "rank": 20,
+    "rank": 21,
     "featured": false,
     "title_ja": "CISAが2つの脆弱性を指摘する中、ハッカーがRejetto HFSを悪用してチェックポイントサーバーを標的に",
     "enriched_by": "free"
@@ -336,7 +352,7 @@
       "CVE-2026-125615"
     ],
     "seed": false,
-    "score": 1.3692,
+    "score": 1.3682,
     "cluster_size": 1,
     "rank": 2,
     "featured": true,
@@ -354,9 +370,9 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 1.0717,
+    "score": 1.071,
     "cluster_size": 1,
-    "rank": 21,
+    "rank": 22,
     "featured": false,
     "title_ja": "Claude AIがML-KEMとML-DSAの数学に対する量子攻撃を発見したが、実用化には程遠い",
     "enriched_by": "free"
@@ -372,9 +388,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0706,
+    "score": 1.0699,
     "cluster_size": 1,
-    "rank": 22,
+    "rank": 23,
     "featured": false,
     "title_ja": "2026年12月1日（火）のISCストームキャストhttps://isc.sans.edu/podcastdetail/10198、（12月1日（火））",
     "enriched_by": "free"
@@ -390,7 +406,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0646,
+    "score": 1.0639,
     "cluster_size": 1,
     "rank": 21,
     "featured": false,
@@ -408,7 +424,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.9674,
+    "score": 0.9667,
     "cluster_size": 1,
     "rank": 76,
     "featured": false,
@@ -426,7 +442,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9656,
+    "score": 0.965,
     "cluster_size": 1,
     "rank": 77,
     "featured": false,
@@ -444,7 +460,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.0607,
+    "score": 1.06,
     "cluster_size": 1,
     "rank": 22,
     "featured": false,
@@ -462,7 +478,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0606,
+    "score": 1.0599,
     "cluster_size": 1,
     "rank": 23,
     "featured": false,
@@ -480,7 +496,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.0602,
+    "score": 1.0595,
     "cluster_size": 1,
     "rank": 46,
     "featured": false,
@@ -498,7 +514,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9629,
+    "score": 0.9623,
     "cluster_size": 1,
     "rank": 78,
     "featured": false,
@@ -516,7 +532,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0581,
+    "score": 1.0574,
     "cluster_size": 1,
     "rank": 47,
     "featured": false,
@@ -534,7 +550,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.1046,
+    "score": 1.1039,
     "cluster_size": 1,
     "rank": 20,
     "featured": false,
@@ -552,7 +568,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.9598,
+    "score": 0.9592,
     "cluster_size": 1,
     "rank": 79,
     "featured": false,
@@ -570,7 +586,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0529,
+    "score": 1.0521,
     "cluster_size": 1,
     "rank": 48,
     "featured": false,
@@ -588,7 +604,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0504,
+    "score": 1.0497,
     "cluster_size": 1,
     "rank": 49,
     "featured": false,
@@ -606,7 +622,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0501,
+    "score": 1.0494,
     "cluster_size": 1,
     "rank": 50,
     "featured": false,
@@ -624,7 +640,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.05,
+    "score": 1.0493,
     "cluster_size": 1,
     "rank": 51,
     "featured": false,
@@ -644,7 +660,7 @@
       "CVE-2026-125812"
     ],
     "seed": false,
-    "score": 1.2069,
+    "score": 1.2061,
     "cluster_size": 1,
     "rank": 16,
     "featured": true,
@@ -663,7 +679,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0489,
+    "score": 1.0481,
     "cluster_size": 1,
     "rank": 52,
     "featured": false,
@@ -681,7 +697,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0486,
+    "score": 1.0479,
     "cluster_size": 1,
     "rank": 53,
     "featured": false,
@@ -699,7 +715,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.953,
+    "score": 0.9524,
     "cluster_size": 1,
     "rank": 83,
     "featured": false,
@@ -717,7 +733,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0472,
+    "score": 1.0465,
     "cluster_size": 1,
     "rank": 54,
     "featured": false,
@@ -735,7 +751,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 1.0466,
+    "score": 1.0459,
     "cluster_size": 1,
     "rank": 55,
     "featured": false,
@@ -753,7 +769,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 1.0426,
+    "score": 1.0419,
     "cluster_size": 1,
     "rank": 58,
     "featured": true,
@@ -772,7 +788,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 1.0416,
+    "score": 1.0409,
     "cluster_size": 1,
     "rank": 59,
     "featured": false,
@@ -790,7 +806,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 1.1971,
+    "score": 1.1963,
     "cluster_size": 1,
     "rank": 17,
     "featured": true,
@@ -809,7 +825,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.0403,
+    "score": 1.0396,
     "cluster_size": 1,
     "rank": 60,
     "featured": false,
@@ -830,7 +846,7 @@
       "CVE-2026-125160"
     ],
     "seed": false,
-    "score": 8.6047,
+    "score": 8.5989,
     "cluster_size": 12,
     "rank": 1,
     "featured": true,
@@ -849,7 +865,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 1.3238,
+    "score": 1.3229,
     "cluster_size": 1,
     "rank": 15,
     "featured": false,
@@ -867,7 +883,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 1.0388,
+    "score": 1.0381,
     "cluster_size": 1,
     "rank": 61,
     "featured": false,
@@ -885,7 +901,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.193,
+    "score": 1.1922,
     "cluster_size": 1,
     "rank": 18,
     "featured": false,
@@ -903,7 +919,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0362,
+    "score": 1.0355,
     "cluster_size": 1,
     "rank": 62,
     "featured": false,
@@ -921,7 +937,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0335,
+    "score": 1.0328,
     "cluster_size": 1,
     "rank": 63,
     "featured": false,
@@ -939,7 +955,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 1.0334,
+    "score": 1.0327,
     "cluster_size": 1,
     "rank": 64,
     "featured": false,
@@ -959,7 +975,7 @@
       "CVE-2026-124286"
     ],
     "seed": false,
-    "score": 1.1809,
+    "score": 1.1801,
     "cluster_size": 1,
     "rank": 19,
     "featured": false,
@@ -977,7 +993,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 2.0378,
+    "score": 2.0364,
     "cluster_size": 3,
     "rank": 13,
     "featured": true,
@@ -996,7 +1012,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.9966,
+    "score": 0.9959,
     "cluster_size": 1,
     "rank": 68,
     "featured": false,
@@ -1014,7 +1030,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.9947,
+    "score": 0.994,
     "cluster_size": 1,
     "rank": 69,
     "featured": false,
@@ -1032,7 +1048,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9846,
+    "score": 0.9839,
     "cluster_size": 1,
     "rank": 70,
     "featured": false,
@@ -1050,7 +1066,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9846,
+    "score": 0.9839,
     "cluster_size": 1,
     "rank": 71,
     "featured": false,
@@ -1068,7 +1084,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9845,
+    "score": 0.9838,
     "cluster_size": 1,
     "rank": 72,
     "featured": false,
@@ -1086,7 +1102,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.9533,
+    "score": 0.9527,
     "cluster_size": 1,
     "rank": 82,
     "featured": false,
@@ -1104,7 +1120,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.949,
+    "score": 0.9483,
     "cluster_size": 1,
     "rank": 84,
     "featured": false,
@@ -1122,7 +1138,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9346,
+    "score": 0.934,
     "cluster_size": 1,
     "rank": 86,
     "featured": false,
@@ -1140,7 +1156,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.9051,
+    "score": 0.9045,
     "cluster_size": 1,
     "rank": 89,
     "featured": false,
@@ -1158,7 +1174,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.8209,
+    "score": 0.8203,
     "cluster_size": 1,
     "rank": 103,
     "featured": false,
@@ -1180,7 +1196,7 @@
       "CVE-2026-136716"
     ],
     "seed": false,
-    "score": 4.4502,
+    "score": 4.4472,
     "cluster_size": 12,
     "rank": 2,
     "featured": false,
@@ -1198,7 +1214,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.8962,
+    "score": 0.8956,
     "cluster_size": 1,
     "rank": 91,
     "featured": false,
@@ -1216,7 +1232,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.8939,
+    "score": 0.8933,
     "cluster_size": 1,
     "rank": 92,
     "featured": false,
@@ -1234,7 +1250,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.8919,
+    "score": 0.8913,
     "cluster_size": 1,
     "rank": 93,
     "featured": false,
@@ -1252,7 +1268,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 1.0185,
+    "score": 1.0178,
     "cluster_size": 1,
     "rank": 65,
     "featured": false,
@@ -1270,7 +1286,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 1.018,
+    "score": 1.0173,
     "cluster_size": 1,
     "rank": 66,
     "featured": false,
@@ -1288,10 +1304,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.8669,
+    "score": 0.8663,
     "cluster_size": 1,
     "rank": 96,
-    "featured": false
+    "featured": false,
+    "title_ja": "ThreatsDay：1,000万のNGINXサービスがリスクにさらされる、250以上の悪意のある拡張機能、AIサーバーのハイジャック + その他のニュース17件",
+    "enriched_by": "free"
   },
   {
     "id": "f5eee8a53f92f417",
@@ -1304,10 +1322,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.859,
+    "score": 0.8584,
     "cluster_size": 1,
     "rank": 97,
-    "featured": false
+    "featured": false,
+    "title_ja": "北朝鮮に関連するPolinRiderが7,600以上のGitHubリポジトリを汚染し、マルウェアを拡散",
+    "enriched_by": "free"
   },
   {
     "id": "27c41b73faa55f9a",
@@ -1320,10 +1340,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.8514,
+    "score": 0.8509,
     "cluster_size": 1,
     "rank": 98,
-    "featured": false
+    "featured": false,
+    "title_ja": "最も注目すべき脅威：セキュリティ制御を回避するフィッシングキットと手法",
+    "enriched_by": "free"
   },
   {
     "id": "420627cd7e6f59c1",
@@ -1336,10 +1358,12 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.8514,
+    "score": 0.8508,
     "cluster_size": 1,
     "rank": 99,
-    "featured": false
+    "featured": false,
+    "title_ja": "1Passwordがハッキングされ、GitHubアカウントの侵害により顧客データとソースコードが盗まれる",
+    "enriched_by": "free"
   },
   {
     "id": "dd168b1ec489e2d2",
@@ -1352,10 +1376,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.7693,
+    "score": 0.7688,
     "cluster_size": 1,
     "rank": 115,
-    "featured": false
+    "featured": false,
+    "title_ja": "キプロスがイランのハッカーによるスパイ行為の標的となる",
+    "enriched_by": "free"
   },
   {
     "id": "457c08cf27ea6f55",
@@ -1371,10 +1397,12 @@
       "CVE-2026-132165"
     ],
     "seed": false,
-    "score": 4.282,
+    "score": 4.2791,
     "cluster_size": 12,
     "rank": 3,
-    "featured": false
+    "featured": false,
+    "title_ja": "Drupalが、現在悪用されている新たな非常に深刻なサイト乗っ取りの脆弱性について警告",
+    "enriched_by": "free"
   },
   {
     "id": "1d57aa7ac03a11fd",
@@ -1389,10 +1417,12 @@
       "CVE-2026-133275"
     ],
     "seed": false,
-    "score": 0.8441,
+    "score": 0.8435,
     "cluster_size": 1,
     "rank": 100,
-    "featured": false
+    "featured": false,
+    "title_ja": "ハッカーがMitel、Juniper、Vates、Danfossの製品における10の脆弱性を悪用",
+    "enriched_by": "free"
   },
   {
     "id": "98bf0c432201829a",
@@ -1405,10 +1435,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.839,
+    "score": 0.8384,
     "cluster_size": 1,
     "rank": 101,
-    "featured": false
+    "featured": false,
+    "title_ja": "13個の悪意のあるNuGetパッケージが、偽の.NETジョブアセスメントをマルウェア配信の罠に変える",
+    "enriched_by": "free"
   },
   {
     "id": "f9dd71240d77151c",
@@ -1421,10 +1453,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 24,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のPalo Alto Networks製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "075ee6e8f5b76e89",
@@ -1437,10 +1471,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 25,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Synology DiskStation Managerに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "a70b127379252310",
@@ -1453,10 +1489,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 26,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Microsoft Edgeに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "fe7eaa63a716252a",
@@ -1469,10 +1507,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 27,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：IBM Guardium Data Protectionに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "f71bba2b6a821812",
@@ -1485,10 +1525,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 28,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：UniFi Accessアプリケーションに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "453317288314695f",
@@ -1501,10 +1543,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 29,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Rubyに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "209765e7c92399b3",
@@ -1517,10 +1561,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 30,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Drupalコアに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "a3a9f72be443b73b",
@@ -1533,10 +1579,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 31,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のSplunk製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "86783f67737fef95",
@@ -1549,10 +1597,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 32,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のASUS製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "ee36d9065ccfaa53",
@@ -1565,10 +1615,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 33,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のF5製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "0da653e458d35d1d",
@@ -1581,10 +1633,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 34,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート： ILIASに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "8684907ca4476dac",
@@ -1597,10 +1651,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 35,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Firefoxに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "accf0a1ffc9c9203",
@@ -1613,10 +1669,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 36,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：プリザンターに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "94fa29de37d23bc0",
@@ -1629,10 +1687,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 37,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：AutoSys Workload Automationに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "679d2227f4a8e03a",
@@ -1645,10 +1705,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 38,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Google Chromeに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "dd420e2596ed0553",
@@ -1661,10 +1723,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 39,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のOracle製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "1ce2e47908e74881",
@@ -1677,10 +1741,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 40,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：複数のAtlassian製品に脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "0b6c183479dc8c40",
@@ -1693,10 +1759,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 41,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：GitLabに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "9cf373f8799774bf",
@@ -1709,10 +1777,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 42,
-    "featured": false
+    "featured": false,
+    "title_ja": "ウィークリーレポート：ONLYOFFICE Docsに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "fc2bd9de31094fa2",
@@ -1725,10 +1795,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 43,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：Apache Shiroに複数の脆弱性",
+    "enriched_by": "free"
   },
   {
     "id": "19e7ee39178c6dee",
@@ -1743,10 +1815,12 @@
       "CVE-2026-123007"
     ],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 44,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：nginxにおける複数の脆弱性（CVE-2026-123007など）について",
+    "enriched_by": "free"
   },
   {
     "id": "02cffacee08d732e",
@@ -1761,10 +1835,12 @@
       "CVE-2026-58115"
     ],
     "seed": false,
-    "score": 1.0603,
+    "score": 1.0596,
     "cluster_size": 1,
     "rank": 45,
-    "featured": false
+    "featured": false,
+    "title_ja": "週次レポート：認証を有効にしていないNode-REDに悪意のある制御フローが登録される問題（CVE-2026-58115）について",
+    "enriched_by": "free"
   },
   {
     "id": "75d3be5138a98021",
@@ -1777,10 +1853,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.744,
+    "score": 0.7435,
     "cluster_size": 1,
     "rank": 119,
-    "featured": false
+    "featured": false,
+    "title_ja": "攻撃者が、不正な採用試験で.NET開発者を標的にする",
+    "enriched_by": "free"
   },
   {
     "id": "5265d3f089dfd72e",
@@ -1793,10 +1871,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7433,
+    "score": 0.7428,
     "cluster_size": 1,
     "rank": 120,
-    "featured": false
+    "featured": false,
+    "title_ja": "ここはボットの世界。私たちはその中で生きているだけです",
+    "enriched_by": "free"
   },
   {
     "id": "57a9de6dd6412718",
@@ -1809,10 +1889,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7428,
+    "score": 0.7423,
     "cluster_size": 1,
     "rank": 121,
-    "featured": false
+    "featured": false,
+    "title_ja": "サイバー保険会社が認識する新たな格差：AI防御の「富める者」と「貧しき者」",
+    "enriched_by": "free"
   },
   {
     "id": "7968afa19ba35d1b",
@@ -1825,10 +1907,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7414,
+    "score": 0.7409,
     "cluster_size": 1,
     "rank": 122,
-    "featured": false
+    "featured": false,
+    "title_ja": "AIが長年セキュリティが抱えてきた問題を明らかにする",
+    "enriched_by": "free"
   },
   {
     "id": "7c0a3009349718ce",
@@ -1841,10 +1925,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7413,
+    "score": 0.7408,
     "cluster_size": 1,
     "rank": 123,
-    "featured": false
+    "featured": false,
+    "title_ja": "中南米で港湾、パイプライン、製造業を標的としたサイバー攻撃が発生",
+    "enriched_by": "free"
   },
   {
     "id": "92db407f26f0f4fe",
@@ -1860,12 +1946,13 @@
       "CVE-2026-129243"
     ],
     "seed": false,
-    "score": 3.6481,
+    "score": 3.6457,
     "cluster_size": 12,
     "rank": 7,
     "featured": true,
     "analysis_ja": "本件は「APT・脅威アクター」分野のニュースで、The Hacker Newsが報じた。CVE（CVE-2026-120705, CVE-2026-129243）が採番されている、修正版またはパッチが提供されている。高度な攻撃者による長期潜伏・情報窃取を想定する必要があり、検知の難易度が高い。推奨対応: 該当IOC・TTPでのスレットハンティング、ログ保全期間の延長、多要素認証と特権アクセスの棚卸しを実施する。複数（12媒体）が取り上げており、業界的な注目度は高い。",
-    "enriched_by": "free"
+    "enriched_by": "free",
+    "title_ja": "ハッカーが2つのGeoServerの脆弱性を悪用。研究者が非認証RCEチェーンについて警告"
   },
   {
     "id": "851806c24f2db9ae",
@@ -1878,10 +1965,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.8129,
+    "score": 0.8123,
     "cluster_size": 1,
     "rank": 104,
-    "featured": false
+    "featured": false,
+    "title_ja": "米国財務省の金融犯罪取締機関が、サイバー侵入を受けて一部のシステムをオフライン化",
+    "enriched_by": "free"
   },
   {
     "id": "b368c84bce94ed6c",
@@ -1898,10 +1987,12 @@
       "CVE-2025-41450"
     ],
     "seed": false,
-    "score": 4.0307,
+    "score": 4.0279,
     "cluster_size": 12,
     "rank": 4,
-    "featured": false
+    "featured": false,
+    "title_ja": "CISAがカタログに10件の既知の悪用された脆弱性を追加",
+    "enriched_by": "free"
   },
   {
     "id": "6a8ceb0f7d1b2b64",
@@ -1914,10 +2005,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9336,
+    "score": 0.933,
     "cluster_size": 1,
     "rank": 87,
-    "featured": false
+    "featured": false,
+    "title_ja": "何が問題になるかわからない場合、認証情報の修正は遅くなります",
+    "enriched_by": "free"
   },
   {
     "id": "d52cc031d711c026",
@@ -1932,10 +2025,12 @@
       "CVE-2026-132165"
     ],
     "seed": false,
-    "score": 3.6374,
+    "score": 3.635,
     "cluster_size": 12,
     "rank": 8,
-    "featured": false
+    "featured": false,
+    "title_ja": "DrupalのFail2Installエクスプロイトの詳細が判明。深刻なRCEの脆弱性が積極的に悪用されている",
+    "enriched_by": "free"
   },
   {
     "id": "3885183f32787fc7",
@@ -1948,10 +2043,12 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.8099,
+    "score": 0.8093,
     "cluster_size": 1,
     "rank": 105,
-    "featured": false
+    "featured": false,
+    "title_ja": "OpenAIの元従業員、社内オフィス盗聴の罪で起訴され、100万ドルの保釈金が認められる",
+    "enriched_by": "free"
   },
   {
     "id": "916629091cfddbe4",
@@ -1964,10 +2061,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.8072,
+    "score": 0.8067,
     "cluster_size": 1,
     "rank": 106,
-    "featured": false
+    "featured": false,
+    "title_ja": "ハッカーがCVSS 10.0のHex.pm RCEの脆弱性を悪用し、6つのパッケージレジストリサーバーを侵害",
+    "enriched_by": "free"
   },
   {
     "id": "be8229fa86883728",
@@ -1980,10 +2079,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.8034,
+    "score": 0.8029,
     "cluster_size": 1,
     "rank": 107,
-    "featured": false
+    "featured": false,
+    "title_ja": "ハッカーがAI主導の攻撃キャンペーンの疑いで24台のチェックポイント管理サーバーを侵害",
+    "enriched_by": "free"
   },
   {
     "id": "7a5ea8907df3325d",
@@ -1996,10 +2097,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.8031,
+    "score": 0.8025,
     "cluster_size": 1,
     "rank": 108,
-    "featured": false
+    "featured": false,
+    "title_ja": "Comと関連するハッカーが、データの窃盗と恐喝を目的として、ビッシングを介してクラウドアカウントを乗っ取る",
+    "enriched_by": "free"
   },
   {
     "id": "d52512d72b3d3b7a",
@@ -2012,10 +2115,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.8026,
+    "score": 0.8021,
     "cluster_size": 1,
     "rank": 109,
-    "featured": false
+    "featured": false,
+    "title_ja": "WordPressが、悪意のあるリリースが公開される前に、バックドアが仕込まれたWP Connectプラグイン6つをブロック",
+    "enriched_by": "free"
   },
   {
     "id": "6478f483b69a61d1",
@@ -2028,10 +2133,12 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.8316,
+    "score": 0.8311,
     "cluster_size": 1,
     "rank": 102,
-    "featured": false
+    "featured": false,
+    "title_ja": "FBIがARTEXに関する警告を発した後、CISOがAIによる攻撃に対して効果のあった対策を報告：Cloud Security Alliance CISOコミュニティが「The Third Wave」を発表",
+    "enriched_by": "free"
   },
   {
     "id": "f3fa36a7a7e1a1fe",
@@ -2044,10 +2151,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9546,
+    "score": 0.9539,
     "cluster_size": 3,
     "rank": 81,
-    "featured": false
+    "featured": false,
+    "title_ja": "2026年11月25日（水）のISCストームキャストhttps://isc.sans.edu/podcastdetail/10194、（11月25日（水））",
+    "enriched_by": "free"
   },
   {
     "id": "cd4d25c27a801ea8",
@@ -2060,10 +2169,12 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.9353,
+    "score": 0.9346,
     "cluster_size": 1,
     "rank": 85,
-    "featured": false
+    "featured": false,
+    "title_ja": "ハッキングの聖杯を追い求めることはどのようなものだったか",
+    "enriched_by": "free"
   },
   {
     "id": "6a6218931c47e3bc",
@@ -2076,10 +2187,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7173,
+    "score": 0.7169,
     "cluster_size": 1,
     "rank": 124,
-    "featured": false
+    "featured": false,
+    "title_ja": "衛星には地上レベルのサイバーセキュリティの問題があります",
+    "enriched_by": "free"
   },
   {
     "id": "7f8f5938b05b8fb0",
@@ -2092,10 +2205,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.7169,
+    "score": 0.7164,
     "cluster_size": 1,
     "rank": 125,
-    "featured": false
+    "featured": false,
+    "title_ja": "Webworm APTがカスタマイズされたSoftEther VPNを使用してネットワークに侵入",
+    "enriched_by": "free"
   },
   {
     "id": "3b8d0a7e0d039061",
@@ -2108,10 +2223,12 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.7166,
+    "score": 0.7161,
     "cluster_size": 1,
     "rank": 126,
-    "featured": false
+    "featured": false,
+    "title_ja": "「ゴッドモード」の欠陥が国境管理に大混乱をもたらす可能性",
+    "enriched_by": "free"
   },
   {
     "id": "6b48789d1147d2db",
@@ -2124,10 +2241,12 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.8978,
+    "score": 0.8972,
     "cluster_size": 1,
     "rank": 90,
-    "featured": false
+    "featured": false,
+    "title_ja": "イラン寄りのVolant Manticoreが、スパイ活動キャンペーンでIPFSベースのKuboShellバックドアを使用",
+    "enriched_by": "free"
   },
   {
     "id": "53b9a53ef0e17be9",
@@ -2140,10 +2259,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7081,
+    "score": 0.7076,
     "cluster_size": 1,
     "rank": 128,
-    "featured": false
+    "featured": false,
+    "title_ja": "サウスイースタン大学がデータを管理する方法",
+    "enriched_by": "free"
   },
   {
     "id": "db22ce6bdf496569",
@@ -2158,10 +2279,12 @@
       "CVE-2026-123903"
     ],
     "seed": false,
-    "score": 1.0077,
+    "score": 1.007,
     "cluster_size": 1,
     "rank": 67,
-    "featured": false
+    "featured": false,
+    "title_ja": "ゼロデイ攻撃の後に、別の深刻度9.8の認証バイパスの脆弱性がVMware vCenterに影響",
+    "enriched_by": "free"
   },
   {
     "id": "a0ae3cb09c406305",
@@ -2178,10 +2301,12 @@
       "CVE-2026-132224"
     ],
     "seed": false,
-    "score": 3.836,
+    "score": 3.8334,
     "cluster_size": 12,
     "rank": 5,
-    "featured": false
+    "featured": false,
+    "title_ja": "CISAがカタログに3つの既知の悪用された脆弱性を追加",
+    "enriched_by": "free"
   },
   {
     "id": "153407077dbd1977",
@@ -2196,10 +2321,12 @@
       "CVE-2026-129713"
     ],
     "seed": false,
-    "score": 0.9836,
+    "score": 0.9829,
     "cluster_size": 1,
     "rank": 73,
-    "featured": false
+    "featured": false,
+    "title_ja": "ダンフォスAK-SM 8xxAシリーズ",
+    "enriched_by": "free"
   },
   {
     "id": "0e0d7bdcc4e24a02",
@@ -2212,10 +2339,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.9836,
+    "score": 0.9829,
     "cluster_size": 1,
     "rank": 74,
-    "featured": false
+    "featured": false,
+    "title_ja": "AutomationDirect C-More EA9プログラミングソフトウェア",
+    "enriched_by": "free"
   },
   {
     "id": "e1d950e00d28b4bf",
@@ -2228,10 +2357,12 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.9836,
+    "score": 0.9829,
     "cluster_size": 1,
     "rank": 75,
-    "featured": false
+    "featured": false,
+    "title_ja": "シュナイダーエレクトリック EcoStruxure Power Build Rapsodyソフトウェア",
+    "enriched_by": "free"
   },
   {
     "id": "74976701e7615db5",
@@ -2244,10 +2375,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.7579,
+    "score": 0.7574,
     "cluster_size": 1,
     "rank": 117,
-    "featured": false
+    "featured": false,
+    "title_ja": "サブネット109.160.32.0/24からのスキャン（11月23日月曜日）",
+    "enriched_by": "free"
   },
   {
     "id": "732957406cb22dd9",
@@ -2260,10 +2393,12 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.9084,
+    "score": 0.9078,
     "cluster_size": 3,
     "rank": 88,
-    "featured": false
+    "featured": false,
+    "title_ja": "2026年11月24日（火）のISCストームキャストhttps://isc.sans.edu/podcastdetail/10192、（11月24日火曜日）",
+    "enriched_by": "free"
   },
   {
     "id": "6a57f5edfd55bc34",
@@ -2276,7 +2411,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.785,
+    "score": 0.7845,
     "cluster_size": 1,
     "rank": 112,
     "featured": false
@@ -2292,7 +2427,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.6818,
+    "score": 0.6813,
     "cluster_size": 1,
     "rank": 135,
     "featured": false
@@ -2308,7 +2443,7 @@
     "category": "apt",
     "cves": [],
     "seed": false,
-    "score": 0.784,
+    "score": 0.7835,
     "cluster_size": 1,
     "rank": 113,
     "featured": false
@@ -2324,7 +2459,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.6817,
+    "score": 0.6812,
     "cluster_size": 1,
     "rank": 136,
     "featured": false
@@ -2340,7 +2475,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.6801,
+    "score": 0.6796,
     "cluster_size": 1,
     "rank": 137,
     "featured": false
@@ -2356,7 +2491,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.6766,
+    "score": 0.6762,
     "cluster_size": 1,
     "rank": 138,
     "featured": false
@@ -2372,7 +2507,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.7757,
+    "score": 0.7752,
     "cluster_size": 1,
     "rank": 114,
     "featured": false
@@ -2391,7 +2526,7 @@
       "CVE-2026-134624"
     ],
     "seed": false,
-    "score": 3.6507,
+    "score": 3.6482,
     "cluster_size": 12,
     "rank": 6,
     "featured": false
@@ -2407,7 +2542,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5926,
+    "score": 0.5922,
     "cluster_size": 1,
     "rank": 144,
     "featured": false
@@ -2423,7 +2558,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.7098,
+    "score": 0.7093,
     "cluster_size": 1,
     "rank": 127,
     "featured": false
@@ -2439,7 +2574,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6753,
+    "score": 0.6748,
     "cluster_size": 1,
     "rank": 139,
     "featured": false
@@ -2455,7 +2590,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.5868,
+    "score": 0.5864,
     "cluster_size": 1,
     "rank": 146,
     "featured": false
@@ -2471,7 +2606,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.5842,
+    "score": 0.5838,
     "cluster_size": 1,
     "rank": 147,
     "featured": false
@@ -2487,7 +2622,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.5824,
+    "score": 0.582,
     "cluster_size": 1,
     "rank": 148,
     "featured": false
@@ -2503,7 +2638,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5785,
+    "score": 0.5782,
     "cluster_size": 1,
     "rank": 149,
     "featured": false
@@ -2522,7 +2657,7 @@
       "CVE-2026-76466"
     ],
     "seed": false,
-    "score": 3.1468,
+    "score": 3.1447,
     "cluster_size": 12,
     "rank": 9,
     "featured": false
@@ -2541,7 +2676,7 @@
       "CVE-2026-109619"
     ],
     "seed": false,
-    "score": 0.7948,
+    "score": 0.7942,
     "cluster_size": 1,
     "rank": 111,
     "featured": false
@@ -2557,7 +2692,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5607,
+    "score": 0.5603,
     "cluster_size": 1,
     "rank": 150,
     "featured": false
@@ -2573,7 +2708,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.5579,
+    "score": 0.5575,
     "cluster_size": 1,
     "rank": 152,
     "featured": false
@@ -2589,7 +2724,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.6412,
+    "score": 0.6408,
     "cluster_size": 1,
     "rank": 140,
     "featured": false
@@ -2605,7 +2740,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5574,
+    "score": 0.557,
     "cluster_size": 1,
     "rank": 153,
     "featured": false
@@ -2621,7 +2756,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.5508,
+    "score": 0.5504,
     "cluster_size": 1,
     "rank": 154,
     "featured": false
@@ -2639,7 +2774,7 @@
       "CVE-2026-126088"
     ],
     "seed": false,
-    "score": 0.8831,
+    "score": 0.8825,
     "cluster_size": 1,
     "rank": 94,
     "featured": false
@@ -2655,7 +2790,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.8831,
+    "score": 0.8825,
     "cluster_size": 1,
     "rank": 95,
     "featured": false
@@ -2673,7 +2808,7 @@
       "CVE-2026-125132"
     ],
     "seed": false,
-    "score": 0.7679,
+    "score": 0.7674,
     "cluster_size": 1,
     "rank": 116,
     "featured": false
@@ -2689,7 +2824,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.544,
+    "score": 0.5436,
     "cluster_size": 1,
     "rank": 155,
     "featured": false
@@ -2705,7 +2840,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5367,
+    "score": 0.5364,
     "cluster_size": 1,
     "rank": 156,
     "featured": false
@@ -2721,7 +2856,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.5329,
+    "score": 0.5325,
     "cluster_size": 1,
     "rank": 157,
     "featured": false
@@ -2737,7 +2872,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5315,
+    "score": 0.5312,
     "cluster_size": 1,
     "rank": 158,
     "featured": false
@@ -2753,7 +2888,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.5314,
+    "score": 0.531,
     "cluster_size": 1,
     "rank": 159,
     "featured": false
@@ -2769,7 +2904,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6064,
+    "score": 0.606,
     "cluster_size": 1,
     "rank": 143,
     "featured": false
@@ -2785,7 +2920,7 @@
     "category": "regulation",
     "cves": [],
     "seed": false,
-    "score": 0.5242,
+    "score": 0.5238,
     "cluster_size": 1,
     "rank": 160,
     "featured": true,
@@ -2806,7 +2941,7 @@
       "CVE-2026-40217"
     ],
     "seed": false,
-    "score": 2.8501,
+    "score": 2.8482,
     "cluster_size": 12,
     "rank": 10,
     "featured": true,
@@ -2824,7 +2959,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.5899,
+    "score": 0.5895,
     "cluster_size": 1,
     "rank": 145,
     "featured": false
@@ -2840,7 +2975,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6147,
+    "score": 0.6143,
     "cluster_size": 1,
     "rank": 142,
     "featured": false
@@ -2856,7 +2991,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5052,
+    "score": 0.5049,
     "cluster_size": 1,
     "rank": 162,
     "featured": false
@@ -2872,7 +3007,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.5052,
+    "score": 0.5049,
     "cluster_size": 1,
     "rank": 163,
     "featured": false
@@ -2888,7 +3023,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.5052,
+    "score": 0.5048,
     "cluster_size": 1,
     "rank": 164,
     "featured": false
@@ -2904,7 +3039,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.5034,
+    "score": 0.503,
     "cluster_size": 1,
     "rank": 165,
     "featured": false
@@ -2922,7 +3057,7 @@
       "CVE-2026-114938"
     ],
     "seed": false,
-    "score": 0.7998,
+    "score": 0.7993,
     "cluster_size": 1,
     "rank": 110,
     "featured": false
@@ -2938,7 +3073,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 129,
     "featured": false
@@ -2956,7 +3091,7 @@
       "CVE-2026-115731"
     ],
     "seed": false,
-    "score": 2.7124,
+    "score": 2.7106,
     "cluster_size": 12,
     "rank": 11,
     "featured": false
@@ -2972,7 +3107,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 130,
     "featured": false
@@ -2988,7 +3123,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 131,
     "featured": false
@@ -3004,7 +3139,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0432,
+    "score": 1.0425,
     "cluster_size": 2,
     "rank": 56,
     "featured": false
@@ -3022,7 +3157,7 @@
       "CVE-2026-111497"
     ],
     "seed": false,
-    "score": 1.5996,
+    "score": 1.5986,
     "cluster_size": 3,
     "rank": 14,
     "featured": false
@@ -3038,7 +3173,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 132,
     "featured": false
@@ -3054,7 +3189,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 1.0432,
+    "score": 1.0425,
     "cluster_size": 2,
     "rank": 57,
     "featured": false
@@ -3070,7 +3205,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 133,
     "featured": false
@@ -3086,7 +3221,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6955,
+    "score": 0.695,
     "cluster_size": 1,
     "rank": 134,
     "featured": false
@@ -3102,7 +3237,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.6259,
+    "score": 0.6255,
     "cluster_size": 2,
     "rank": 141,
     "featured": false
@@ -3120,7 +3255,7 @@
       "CVE-2026-111497"
     ],
     "seed": false,
-    "score": 0.9598,
+    "score": 0.9591,
     "cluster_size": 3,
     "rank": 80,
     "featured": false
@@ -3136,7 +3271,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.4793,
+    "score": 0.479,
     "cluster_size": 1,
     "rank": 167,
     "featured": false
@@ -3152,7 +3287,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.4793,
+    "score": 0.479,
     "cluster_size": 1,
     "rank": 168,
     "featured": false
@@ -3168,7 +3303,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.4792,
+    "score": 0.4789,
     "cluster_size": 1,
     "rank": 169,
     "featured": false
@@ -3184,7 +3319,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.4789,
+    "score": 0.4785,
     "cluster_size": 1,
     "rank": 170,
     "featured": false
@@ -3203,7 +3338,7 @@
       "CVE-2026-123039"
     ],
     "seed": false,
-    "score": 2.5589,
+    "score": 2.5571,
     "cluster_size": 12,
     "rank": 12,
     "featured": false
@@ -3219,7 +3354,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.4887,
+    "score": 0.4884,
     "cluster_size": 2,
     "rank": 166,
     "featured": false
@@ -3237,7 +3372,7 @@
       "CVE-2026-111497"
     ],
     "seed": false,
-    "score": 0.7493,
+    "score": 0.7488,
     "cluster_size": 3,
     "rank": 118,
     "featured": false
@@ -3253,7 +3388,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.3781,
+    "score": 0.3778,
     "cluster_size": 1,
     "rank": 172,
     "featured": false
@@ -3269,7 +3404,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.4485,
+    "score": 0.4482,
     "cluster_size": 1,
     "rank": 171,
     "featured": false
@@ -3285,7 +3420,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.5065,
+    "score": 0.5062,
     "cluster_size": 1,
     "rank": 161,
     "featured": false
@@ -3301,7 +3436,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.5593,
+    "score": 0.5589,
     "cluster_size": 1,
     "rank": 151,
     "featured": false
@@ -3317,7 +3452,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3569,
     "cluster_size": 1,
     "rank": 173,
     "featured": false
@@ -3333,7 +3468,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3569,
     "cluster_size": 1,
     "rank": 174,
     "featured": false
@@ -3349,7 +3484,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3569,
     "cluster_size": 1,
     "rank": 175,
     "featured": false
@@ -3365,7 +3500,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3569,
     "cluster_size": 1,
     "rank": 176,
     "featured": false
@@ -3381,7 +3516,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3569,
     "cluster_size": 1,
     "rank": 177,
     "featured": false
@@ -3397,7 +3532,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.3571,
+    "score": 0.3568,
     "cluster_size": 1,
     "rank": 178,
     "featured": false
@@ -3413,7 +3548,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.3241,
+    "score": 0.3239,
     "cluster_size": 1,
     "rank": 179,
     "featured": false
@@ -3429,7 +3564,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.2922,
+    "score": 0.292,
     "cluster_size": 1,
     "rank": 180,
     "featured": false
@@ -3447,7 +3582,7 @@
       "CVE-2026-111497"
     ],
     "seed": false,
-    "score": 0.2318,
+    "score": 0.2317,
     "cluster_size": 1,
     "rank": 1,
     "featured": true
@@ -3463,7 +3598,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.1978,
+    "score": 0.1977,
     "cluster_size": 1,
     "rank": 2,
     "featured": false
@@ -3479,7 +3614,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.1577,
+    "score": 0.1576,
     "cluster_size": 1,
     "rank": 3,
     "featured": true
@@ -3495,7 +3630,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.1424,
+    "score": 0.1423,
     "cluster_size": 1,
     "rank": 4,
     "featured": true
@@ -3511,7 +3646,7 @@
     "category": "ransomware",
     "cves": [],
     "seed": false,
-    "score": 0.1113,
+    "score": 0.1112,
     "cluster_size": 1,
     "rank": 6,
     "featured": false
@@ -3529,7 +3664,7 @@
       "CVE-2026-106931"
     ],
     "seed": false,
-    "score": 0.1274,
+    "score": 0.1273,
     "cluster_size": 1,
     "rank": 5,
     "featured": false
@@ -3545,7 +3680,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.1079,
+    "score": 0.1078,
     "cluster_size": 1,
     "rank": 7,
     "featured": false
@@ -3577,9 +3712,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.0107,
+    "score": 0.0106,
     "cluster_size": 1,
-    "rank": 62,
+    "rank": 68,
     "featured": false
   },
   {
@@ -3717,7 +3852,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.0129,
+    "score": 0.0128,
     "cluster_size": 1,
     "rank": 19,
     "title_ja": "PaperCutは、悪用された欠陥のための2番目の緊急パッチをリリースします",
@@ -3753,7 +3888,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.0114,
+    "score": 0.0113,
     "cluster_size": 1,
     "rank": 34,
     "title_ja": "GiveWP WordPress寄付プラグインの欠陥により、ハッカーはサーバーコマンドを実行できます",
@@ -4083,9 +4218,9 @@
       "CVE-2026-65643"
     ],
     "seed": false,
-    "score": 0.0112,
+    "score": 0.0111,
     "cluster_size": 1,
-    "rank": 40,
+    "rank": 41,
     "title_ja": "重大なcPanelの欠陥により、1つのホスティングカスタマーがサーバー全体のルートコントロールを奪う可能性があります",
     "enriched_by": "free",
     "featured": false
@@ -4119,7 +4254,7 @@
     "category": "vulnerability",
     "cves": [],
     "seed": false,
-    "score": 0.0189,
+    "score": 0.0188,
     "cluster_size": 2,
     "rank": 13,
     "title_ja": "攻撃でPaperCut Zero - Dayが悪用され、すべてのNGおよびMFバージョンに影響を与えます",
@@ -4319,7 +4454,7 @@
     "category": "data-breach",
     "cves": [],
     "seed": false,
-    "score": 0.0094,
+    "score": 0.0093,
     "cluster_size": 1,
     "rank": 93,
     "title_ja": "マンチェスター空港グループ、ハッカーが旅行者のデータを盗んだと発表",
@@ -4463,7 +4598,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.014,
+    "score": 0.0139,
     "cluster_size": 2,
     "rank": 18,
     "title_ja": "オーストラリア、サプライチェーン攻撃の背後にいるTeamPCPハッカー容疑者を逮捕",
@@ -4722,7 +4857,7 @@
     "seed": false,
     "score": 0.0084,
     "cluster_size": 1,
-    "rank": 127,
+    "rank": 126,
     "title_ja": "ロシアのハッカー、メッセージングアプリを介してEU当局者をフィッシング",
     "enriched_by": "free",
     "featured": false
@@ -4756,7 +4891,7 @@
     "category": "cloud-oss",
     "cves": [],
     "seed": false,
-    "score": 0.0093,
+    "score": 0.0092,
     "cluster_size": 1,
     "rank": 103,
     "title_ja": "SPARK RATはカンボジアを標的にし、脆弱なOPSWATドライバーを悪用してセキュリティツールを無効にします",
@@ -4846,7 +4981,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.0164,
+    "score": 0.0163,
     "cluster_size": 5,
     "rank": 14,
     "title_ja": "ISC Stormcast 2026年8月27日（木） https://isc.sans.edu/podcastdetail/10070 （ 8月27日（木） ）",
@@ -4882,7 +5017,7 @@
     "category": "ai",
     "cves": [],
     "seed": false,
-    "score": 0.0082,
+    "score": 0.0081,
     "cluster_size": 1,
     "rank": 133,
     "title_ja": "「HTTPターミネーター」が新規の同期解除攻撃を探しています",
@@ -5051,7 +5186,7 @@
     "seed": false,
     "score": 0.0112,
     "cluster_size": 1,
-    "rank": 41,
+    "rank": 40,
     "title_ja": "CISA脆弱性レビュー",
     "enriched_by": "free",
     "featured": false
@@ -5196,7 +5331,7 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.0088,
+    "score": 0.0087,
     "cluster_size": 1,
     "rank": 121,
     "title_ja": "国際刑事警察機構のジャッカルIV作戦が58人を逮捕、世界的なサイバー詐欺取り締まりで263人を特定",
@@ -5690,9 +5825,9 @@
     "category": "tools-research",
     "cves": [],
     "seed": false,
-    "score": 0.0085,
+    "score": 0.0084,
     "cluster_size": 1,
-    "rank": 126,
+    "rank": 127,
     "title_ja": "ホスト名としてのIPアドレスの難読化（ 8月25日火曜日）",
     "enriched_by": "free",
     "featured": false
@@ -5839,7 +5974,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 63,
+    "rank": 62,
     "title_ja": "2つのSOCの物語： 2つのレッドチーム評価からの洞察",
     "enriched_by": "free",
     "featured": false
@@ -5857,7 +5992,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 64,
+    "rank": 63,
     "title_ja": "Ebyte NE 2 - D 11",
     "enriched_by": "free",
     "featured": false
@@ -5875,7 +6010,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 65,
+    "rank": 64,
     "title_ja": "Bendix EC 80ブレーキECU",
     "enriched_by": "free",
     "featured": false
@@ -5893,7 +6028,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 66,
+    "rank": 65,
     "title_ja": "古野FA -50クラスB AISトランスポンダ",
     "enriched_by": "free",
     "featured": false
@@ -5911,7 +6046,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 67,
+    "rank": 66,
     "title_ja": "レントスマートホーム",
     "enriched_by": "free",
     "featured": false
@@ -5929,7 +6064,7 @@
     "seed": false,
     "score": 0.0107,
     "cluster_size": 1,
-    "rank": 68,
+    "rank": 67,
     "title_ja": "Zoneminder",
     "enriched_by": "free",
     "featured": false
@@ -6205,7 +6340,7 @@
       "CVE-2026-73570"
     ],
     "seed": false,
-    "score": 0.0316,
+    "score": 0.0315,
     "cluster_size": 11,
     "rank": 7,
     "title_ja": "CISAがカタログに1つの既知の脆弱性を追加",
