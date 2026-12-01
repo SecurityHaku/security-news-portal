@@ -39,14 +39,20 @@ jobs:
       - name: 採点
         run: python scripts/score.py
 
-      - name: 日本語化（翻訳のみ。無料エンジン。キー設定時はLLM）
-        run: python scripts/enrich.py --only-translate
+      - name: 日本語化（最大3分）
+        run: |
+          # 翻訳が中断しても、収集・採点済みのデータをコミットできるようにする。
+          git add site/data/news.json site/data/meta.json
+          if timeout --kill-after=10s 180s python -u scripts/enrich.py --only-translate --limit 60; then
+            git add site/data/news.json site/data/meta.json
+          else
+            echo "::warning::日本語化を完了できなかったため、収集・採点済みのデータを保存します。"
+          fi
 
       - name: 変更をコミット
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add site/data/news.json
           if git diff --cached --quiet; then
             echo "変更なし"
           else
