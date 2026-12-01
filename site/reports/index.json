@@ -1,5 +1,15 @@
 [
   {
+    "month": "2026-11",
+    "month_label": "2026年11月",
+    "file": "security-report-2026-11.pdf",
+    "pdf": "security-report-2026-11.pdf",
+    "html": "security-report-2026-11.html",
+    "total": 180,
+    "top_n": 8,
+    "generated_at": "2026-12-02 00:10 JST"
+  },
+  {
     "month": "2026-08",
     "month_label": "2026年8月",
     "file": "security-report-2026-08.pdf",
