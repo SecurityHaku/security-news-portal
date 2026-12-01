@@ -1,6 +1,6 @@
 name: 月次レポート生成・送信
 
-# 毎月1日 09:00 JST（= 前日 00:00 UTC）に前月分のレポートPDFを生成し、メール送信する。
+# 毎月1日 09:00 JST（= 同日 00:00 UTC）に前月分のレポートPDFを生成する。
 # 手動実行時は対象月とメール送信の有無を指定できる。
 on:
   schedule:
@@ -14,7 +14,7 @@ on:
       send_email:
         description: "メールを送信する"
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write
@@ -64,17 +64,38 @@ jobs:
           python scripts/collect.py
           python scripts/score.py
 
-      - name: 日本語化 + 着眼点（無料エンジン。ANTHROPIC_API_KEY 設定時はLLM）
-        run: python scripts/enrich.py
+      - name: 日本語化と着眼点（対象月・最大3分）
+        run: |
+          month="${REPORT_MONTH:-$(PYTHONPATH=scripts python -c 'import common; print(common.previous_month_key())')}"
+          backup=$(mktemp -d)
+          cp site/data/news.json site/data/meta.json "$backup/"
+          if ! timeout --kill-after=10s 180s python -u scripts/enrich.py --month "$month" --limit 60; then
+            echo "::warning::日本語化を完了できなかったため、収集データとルールベースの着眼点でPDFを生成します。"
+            cp "$backup/news.json" "$backup/meta.json" site/data/
+            python scripts/enrich.py --engine free --only-analysis --month "$month"
+          fi
 
       - name: レポート生成
-        run: python scripts/generate_report.py
+        run: |
+          python scripts/generate_report.py
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          import os
+          import common
+
+          month = os.environ.get("REPORT_MONTH", "").strip() or common.previous_month_key()
+          index = json.loads((common.REPORTS_DIR / "index.json").read_text(encoding="utf-8"))
+          report = next((entry for entry in index if entry["month"] == month), {})
+          pdf = report.get("pdf")
+          if not pdf or not (common.REPORTS_DIR / pdf).read_bytes().startswith(b"%PDF-"):
+              raise SystemExit(f"PDF未生成: {month}")
+          PY
 
       - name: データ・レポートをコミット
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add site/data/news.json site/reports
+          git add site/data/news.json site/data/meta.json site/reports
           if git diff --cached --quiet; then
             echo "変更なし"
           else
@@ -83,5 +104,5 @@ jobs:
           fi
 
       - name: メール送信
-        if: ${{ github.event_name == 'schedule' || inputs.send_email }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.send_email }}
         run: python scripts/send_email.py
